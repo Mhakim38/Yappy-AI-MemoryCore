@@ -16,6 +16,8 @@
 | **Web Push: verify, debug, targeted-push pitfalls** | `integration/web-push-verify-and-debug.md` | 2️⃣ Proven | Laravel PWA | ✅ Active |
 | **BillPlz Payment Gateway** | `integration/billplz-integration.md` | 2️⃣ Proven | Laravel | ✅ Active |
 | **PERKESO GIG Workers API** | `integration/perkeso-gig-api.md` | 2️⃣ Proven | Laravel | ✅ Active |
+| **ToyyibPay Payment Gateway** (from upstream) | `integration/toyyibpay-payment-gateway.md` | Upstream, not yet used by us | Laravel | Reference |
+| **ToyyibPay Webhook Verification** (from upstream) | `security/toyyibpay-webhook-verification.md` | Upstream, not yet used by us | Laravel | Reference |
 | **Procedural 3D showcase site (build + host)** | `process/procedural-3d-showcase-site.md` | 2️⃣ Proven | Three.js, GSAP, Apache | ✅ Active |
 
 ### Database & Backend Patterns
