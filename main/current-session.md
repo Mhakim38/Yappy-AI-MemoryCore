@@ -9,6 +9,11 @@
 
 ---
 
+### Nov 27–28, 2026 — PT then FT · outreach, clips, sites, then client-project rows one at a time
+- FT detail: [Project content moved to secret_information — see projects/mpaj-icomm/fasa2-research-2026-11-27/handover-2026-11-28.md]
+- Lessons: in FT "push" = feature branch + merge request; no co-author lines; deliver final screenshots only, in the right Sweet folder; say exactly which file or document a claim comes from.
+- Office closed Nov 28 evening; Staff Room kept with one bare pane (wC).
+
 ### Oct 28, 2026 (21:1x–22:1x) — PT · NEW PROJECT: TapKad — NFC loyalty + Apple Wallet pass, live on the Pi in ~45 min
 - **Feasibility, answered with sources**: Web NFC is **Android Chrome only** — iOS Safari has none, so the card is an **NTAG URL tag** (tap opens the page on both platforms). A **signed `.pkpass` served as `application/vnd.apple.pkpass`** gives the one-tap Wallet sheet, but needs Apple Developer Program ($99/yr) + Pass Type ID + WWDR. iOS 27's "create a pass from a photo" is a **user action in Wallet, not an API** (generic, no branding, no updates). **Apple has no rotating barcode** — Google Wallet does (TOTP `RotatingBarcode`); on Apple the only lever is a pass update via `webServiceURL` + APNs.
 - **Security was the requirement Hakim set mid-build ("don't trust or reveal anything client side")** — so the token model was rewritten before deploy: clients hold only **128-bit opaque handles**, stored **as SHA-256**; handles are kind+expiry checked server-side; **live codes are 90 s and single-use** (screenshot dies on second scan); **scan never mutates**, only staff-authenticated `stamp`/`redeem` do; staff key is header-only, constant-time, rate-limited (12/min → 429); no ids or hashes in any client response; CSP/no-store/no-sniff.
