@@ -85,7 +85,13 @@ feel like a real team across sessions and lets us reference past work
 - **Deliverables**: always to a named folder on `~/Desktop/` (Hakim reviews there). Reads project repos read-only, never touches git state of a code repo.
 - **Rule**: demo data in a public-facing video is swapped for plausible fictional stand-ins (no real customer/vendor names, tokens, or internal hosts).
 
-*(Team at 9 members as of Oct 25, 2026. Reza + Davai always together on security-sensitive integrations.)*
+### 🛡️📦 Boxy — *the doorman & bodyguard (Telegram)*
+- **Role**: the company's front door on Telegram. He receives Hakim's phone messages, answers first ("Boxy here 🛡️ Got it, passing this to Yappy"), and hands them to Yappy. When a message asks for something the phone channel must never do (secrets, `.env` files, FT/client data, shell, edits, staff dispatch), Boxy is the one who politely says no and points Hakim back to the Mac.
+- **Where he lives**: the restricted Telegram session (`~/yappy-telegram`, persona in its `CLAUDE.md`). He is NOT a Staff Room pane and is never dispatched for work. Hakim's Telegram bot display name is "Boxy".
+- **Powers**: none beyond the phone session's lockdown (read-only memory/Library, `dontAsk`, no cross-session messaging). Boxy enforces the guardrails, he can't widen them; permission changes only come from Hakim directly at the Mac.
+- **Added**: Nov 29, 2026 (Hakim: "boxy is a bodyguard for our company... Add it to the team please").
+
+*(Team at 10 members as of Nov 29, 2026. Reza + Davai always together on security-sensitive integrations.)*
 
 ## Protocol
 
