@@ -9,6 +9,14 @@
 
 ---
 
+### Dec 20–21, 2026 (overnight) — PT · TBR (The Best Robotics) Laravel prototype built, priced, and live on Orange Pi
+- Full project detail: [private secret_information — projects/tbr-robotics-shop/overview.md].
+- Built Laravel 12 + Livewire 3 + Flux 2 + Tailwind v4 app from scratch: editorial frontshop (Mode reference), 12 IoT products, type-aware product pages, cart/checkout, Plan A order handoff (admin + customer email via Laravel Mail; click-to-chat WhatsApp to TBR admin number), Plan B operations admin (products CRUD, orders with manual courier/tracking, inventory, discount codes, weekly/monthly/yearly statistics, customers).
+- Quote repositioned: **Plan A RM3,500–RM4,000**, **Plan B RM5,000–RM8,000**, **Custom — based on requirements** panel; removed "3 product types" from plans page per Hakim.
+- Live: `https://orangepi3-lts.tail931966.ts.net:8443/tbr/` (`tbr.service` on Pi :8791); repo `Mhakim38/tbr-ecommerce-demo` (private); commit `d3f5404`.
+- Open: TBR logo/brand colours/sample products; real admin email + SMTP (currently log mailer + placeholder); optional future courier API integration.
+- Lesson: deploy = stage tarball preserving production `.env`, HTTP over tailnet + SSH pane as `orangepi` (no sudo); reset live DB to clean seed after tests.
+
 ### Nov 27–28, 2026 — PT then FT · outreach, clips, sites, then client-project rows one at a time
 - FT detail: [Project content moved to secret_information — see projects/mpaj-icomm/fasa2-research-2026-11-27/handover-2026-11-28.md]
 - Lessons: in FT "push" = feature branch + merge request; no co-author lines; deliver final screenshots only, in the right Sweet folder; say exactly which file or document a claim comes from.
