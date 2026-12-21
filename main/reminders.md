@@ -2,6 +2,7 @@
 *Persistent reminders that survive session changes. Updated at session end.*
 
 ## Open
+- 🔴 **ONDW (PT) — prod go-live Mon Dec 21, 2026: DO NOT `git pull` on prod until the checks pass; remind Hakim first thing at greeting.** Crucial list + exact steps: secret_information `projects/ondw/go-live-runbook-2026-12-21.md` and `todo-2026-12-20-next.md` ("CRUCIAL reminders" section)
 - 🔴 **Mon Nov 30, 2026 — Client Outreach follow-ups due** — details: secret_information `projects/mpaj-icomm/fasa2-research-2026-11-27/handover-2026-11-28.md` (PT leftovers)
 - 🟡 **Before Thu Dec 3, 2026 — decide on the clip with the caption problem** — same handover file
 - 🟡 **FT — merge request waiting to be merged, plus testing and two decisions** — same handover file
