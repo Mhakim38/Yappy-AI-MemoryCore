@@ -9,6 +9,11 @@
 
 ---
 
+### Dec 22, 2026 (10:35 MYT) — PT · TBR morning check-in, no new changes
+- TBR package unchanged since last save: quotation `QUO-TBR-001` final at TBR repo `2ef7522` (3 pages, no signatures, acceptance via written WhatsApp/email, 50/30/20 payment, member RM5,850, 6 months support from go-live = 4 warranty + 2 member, valid until 04/01/2027, EasyParcel TBC, recurring pricing pending).
+- Live demo + tutorials unchanged: `https://orangepi3-lts.tail931966.ts.net:8443/tbr/` (`/tutorials`, `/admin/lessons`).
+- Open: send quotation to Bahirah; TBR logo/colours/content; real admin email + SMTP; FIUU/EasyParcel; Hostinger/Exabyte recurring pricing later.
+
 ### Dec 20–21, 2026 (overnight) — PT · TBR (The Best Robotics) Laravel prototype built, priced, and live on Orange Pi
 - Full project detail: [private secret_information — projects/tbr-robotics-shop/overview.md].
 - Built Laravel 12 + Livewire 3 + Flux 2 + Tailwind v4 app from scratch: editorial frontshop (Mode reference), 12 IoT products, type-aware product pages, cart/checkout, Plan A order handoff (admin + customer email via Laravel Mail; click-to-chat WhatsApp to TBR admin number), Plan B operations admin (products CRUD, orders with manual courier/tracking, inventory, discount codes, weekly/monthly/yearly statistics, customers).
