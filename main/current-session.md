@@ -9,6 +9,9 @@
 
 ---
 
+### Dec 23, 2026 (10:48 MYT) — PT · TBR check-in, no new changes
+- Nothing changed since Dec 22: TBR quotation `2ef7522` and live demo unchanged. Open items remain: send quotation to Bahirah; TBR logo/colours/content; real admin email + SMTP; FIUU/EasyParcel; Hostinger/Exabyte recurring pricing later.
+
 ### Dec 22, 2026 (10:35 MYT) — PT · TBR morning check-in, no new changes
 - TBR package unchanged since last save: quotation `QUO-TBR-001` final at TBR repo `2ef7522` (3 pages, no signatures, acceptance via written WhatsApp/email, 50/30/20 payment, member RM5,850, 6 months support from go-live = 4 warranty + 2 member, valid until 04/01/2027, EasyParcel TBC, recurring pricing pending).
 - Live demo + tutorials unchanged: `https://orangepi3-lts.tail931966.ts.net:8443/tbr/` (`/tutorials`, `/admin/lessons`).
