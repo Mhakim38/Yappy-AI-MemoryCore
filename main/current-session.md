@@ -9,6 +9,13 @@
 
 ---
 
+### Dec 23, 2026 (10:54 MYT) — PT · TBR: client confirmed proceed + client content/asset checklist built
+- **Good news:** Hakim confirmed TBR proceeding on making the e-commerce (Plan B). Recorded 2026-12-23; written quotation acceptance + 50% deposit invoice still to confirm.
+- Built client-facing checklist `docs/TBR-Content-Assets-Checklist.html` in TBR repo (`/Users/hakim/Sweet/PT-Projects/TBR`): 57 tickable items across 10 sections — business/SSM info, brand assets & homepage copy, product catalogue fields + photo specs (1200×1200, up to 4), tutorials/YouTube links, FIUU onboarding docs + secure key handover, shipping/courier/EasyParcel, email/SMTP + admin users, domain/hosting terms, legal policies (PDPA/return/T&C), sign-off. Progress bar + localStorage, print/PDF; verified in browser (57 items, tick persists).
+- Nadia (compliance) + Sora (FIUU) research folded in: SSM display, PDPA notice, CPA refund policy, e-Invoice threshold confirmation, FIUU KYC/bank/site requirements + Merchant ID/Verify Key/Secret Key via password manager.
+- **Build note discovered:** admin Products has no real image upload yet — uses preset SVG `art_key`; add product photo upload during build so client photos can go live.
+- Checklist ready to send to Bahirah; open items otherwise unchanged.
+
 ### Dec 23, 2026 (10:48 MYT) — PT · TBR check-in, no new changes
 - Nothing changed since Dec 22: TBR quotation `2ef7522` and live demo unchanged. Open items remain: send quotation to Bahirah; TBR logo/colours/content; real admin email + SMTP; FIUU/EasyParcel; Hostinger/Exabyte recurring pricing later.
 
