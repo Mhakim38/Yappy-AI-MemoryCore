@@ -9,6 +9,11 @@
 
 ---
 
+### Dec 23, 2026 (12:50 MYT) — PT · TBR: deposit PAID + upload Drive folder supplied
+- **TBR has paid the 50% deposit** (50/30/20 terms; member quote RM5,850 → 50% = RM2,925 to confirm against receipt). Build timeline can start once final content + FIUU account/API access arrive.
+- Hakim already gave TBR the upload folder: `https://drive.google.com/drive/folders/1LTNv0EBULhZSLZC-EzW2FWKCZor21imO?usp=drive_link` — added as the "Upload folder" link at the top of `docs/TBR-Content-Assets-Checklist.html`.
+- Next project steps: product photo upload in admin Products (currently preset SVG `art_key` only), real SMTP, FIUU onboarding follow-up, kickoff schedule.
+
 ### Dec 23, 2026 (10:54 MYT) — PT · TBR: client confirmed proceed + client content/asset checklist built
 - **Good news:** Hakim confirmed TBR proceeding on making the e-commerce (Plan B). Recorded 2026-12-23; written quotation acceptance + 50% deposit invoice still to confirm.
 - Built client-facing checklist `docs/TBR-Content-Assets-Checklist.html` in TBR repo (`/Users/hakim/Sweet/PT-Projects/TBR`): 57 tickable items across 10 sections — business/SSM info, brand assets & homepage copy, product catalogue fields + photo specs (1200×1200, up to 4), tutorials/YouTube links, FIUU onboarding docs + secure key handover, shipping/courier/EasyParcel, email/SMTP + admin users, domain/hosting terms, legal policies (PDPA/return/T&C), sign-off. Progress bar + localStorage, print/PDF; verified in browser (57 items, tick persists).
