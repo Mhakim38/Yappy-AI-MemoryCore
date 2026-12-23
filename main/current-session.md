@@ -9,6 +9,12 @@
 
 ---
 
+### Dec 23, 2026 (12:55 MYT) — PT · TBR: RM3,000 deposit received + Orange Pi deploy checklist built
+- **TBR paid RM3,000 deposit** (member 50% = RM2,925; RM75 over/rounded). Balance on member RM5,850 = RM2,850: 30% RM1,755 at working-prototype approval; final 20% RM1,170 less RM75 credit = RM1,095 before go-live (confirm if standard RM6,500 applies instead).
+- Advice: send a **deposit invoice/receipt marked PAID** (no signature needed; for her records) + get written WhatsApp/email acceptance of quote + member price; invoices only needed at milestones (30%/20%).
+- Built internal **Orange Pi deploy checklist**: `docs/TBR-OrangePi-Deploy-Checklist.html` (50 items, 7 sections: access, Mac pre-flight, backup/transfer, Pi deploy, public verification, rollback, real go-live extras; progress saved, print/PDF). Verified browser: 50 boxes, tick persists.
+- Deploy facts encoded: `/var/www/tbr`, `tbr.service` 127.0.0.1:8791, Funnel :8443 paths `/tbr` + `/livewire`, never `tailscale funnel reset`, herdr pane as `orangepi` (no sudo), stage tarball preserving `.env`, tailnet HTTP handoff `100.117.129.35:8899`.
+
 ### Dec 23, 2026 (12:50 MYT) — PT · TBR: deposit PAID + upload Drive folder supplied
 - **TBR has paid the 50% deposit** (50/30/20 terms; member quote RM5,850 → 50% = RM2,925 to confirm against receipt). Build timeline can start once final content + FIUU account/API access arrive.
 - Hakim already gave TBR the upload folder: `https://drive.google.com/drive/folders/1LTNv0EBULhZSLZC-EzW2FWKCZor21imO?usp=drive_link` — added as the "Upload folder" link at the top of `docs/TBR-Content-Assets-Checklist.html`.
