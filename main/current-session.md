@@ -9,6 +9,13 @@
 
 ---
 
+### Dec 23, 2026 (16:33 MYT) — PT · TBR: production build LIVE + documents + save
+- Quote accepted. Made paid deposit receipt `INV-TBR-001` (RM3,000; member RM5,850; RM75 credit; balance RM2,850 = RM1,755 at prototype approval + RM1,095 before go-live) and 16-clause Service Agreement — HTML + PDF in TBR `docs/`.
+- Demo → real product: FK-normalised schema (categories, customers, product_images; orders.customer_id / discount_code_id; payment states; users.is_admin), admin login (`php artisan tbr:admin`), product photo uploads, digital delivery link + parcel fields, FIUU hosted checkout (signed request, skey verification, idempotent mark-paid), emails + Drive link only after paid; removed demo bar/plan switcher/plans page/simulated copy. 18 tests / 101 assertions green.
+- Deployed live to Orange Pi (TBR commits `ba54c32`, `4cc9418`, `bfab718`): DB migrated with data intact (19 orders, 12 products, 15 customers); backups `~/tbr-backups`; previous release `/var/www/tbr-prev`. Verified public: home/shop/tutorials 200, `/admin` → https `/tbr/admin/login`, test checkout + test pay works, Drive link unlocks after pay.
+- Live demo notes: `.env` has `FIUU_TEST_MODE=true` (demo only — MUST be false at real launch); temp admin `admin@tbr.local` creds in Pi `~/tbr-admin-credentials.txt` (chmod 600) — replace. Deploy gotchas: exclude `bootstrap/cache/*.php`; copy live DB before migrate (both added to deploy checklist).
+- Questions for Hakim + full detail: secret_information `projects/tbr-robotics-shop/overview.md` (SSM/address, TBR admin email/SMTP, FIUU keys, logo/content, test orders cleanup).
+
 ### Dec 23, 2026 (12:55 MYT) — PT · TBR: RM3,000 deposit received + Orange Pi deploy checklist built
 - **TBR paid RM3,000 deposit** (member 50% = RM2,925; RM75 over/rounded). Balance on member RM5,850 = RM2,850: 30% RM1,755 at working-prototype approval; final 20% RM1,170 less RM75 credit = RM1,095 before go-live (confirm if standard RM6,500 applies instead).
 - Advice: send a **deposit invoice/receipt marked PAID** (no signature needed; for her records) + get written WhatsApp/email acceptance of quote + member price; invoices only needed at milestones (30%/20%).
