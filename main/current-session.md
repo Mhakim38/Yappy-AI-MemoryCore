@@ -9,6 +9,11 @@
 
 ---
 
+### Dec 28, 2026 (20:15 MYT) — PT · TBR: UAT checklist published; remaining launch blockers
+- **UAT artifact created + live:** TBR `docs/TBR-UAT-Checklist.html` (commit `2dfc17a`, pushed) and Project Hub `docs/tbr/TBR-UAT-Checklist.html` + documents entry (commit `cdc2b46`, pushed). 44 checks: 29 verified, 15 pending TBR; filters, saved progress, print/PDF, mobile 0 overflow.
+- **Extra checks:** Staging Admin → Settings save on MySQL returned 302, wrote 8 encrypted rows, 0 plaintext dummy secrets; live mobile product→cart→checkout overflow 0; live `/tbr/` + `/tbr/projects/` 200; ProjectHub API documents has 4 generated docs incl. uat-checklist.
+- **Still blocked on TBR/Hakim (cannot fabricate):** FIUU real Merchant ID/Verify/Secret keys (enter in Admin → Settings; no keys in Drive), SMTP credentials + test email, real admin email/password, final catalogue/photos + tutorial list/links, policies (refund/shipping/privacy/PDPA/T&C), agreement sign-off, SSM renewal due 25/01/2027, sample/test order cleanup decision, domain/hosting + EasyParcel decision, UAT sign-off. TBR Drive folder still only has Logo, CERT_INFO003213095.pdf, INFO.
+
 ### Dec 28, 2026 (20:10 MYT) — PT · TBR: production hardening LIVE (MySQL, per-unit inventory, locks/queue)
 - **TBR commits pushed:** `7cdd231` + `731dd1a` + `861114a`. All phases implemented and deployed; local suite 38 passed / 220 assertions; Vite build green.
 - **MySQL 8 prod + staging live** (userland MySQL 8.0.46 on 127.0.0.1:3307, InnoDB, separate DBs/users): `tbr_prod` + `tbr_staging`; `tbr:preflight` passes both. `tbr_prod` counts: 12 products, 21 orders, 502 inventory units, 1 user; restore drill into `tbr_staging_restore` matched.
