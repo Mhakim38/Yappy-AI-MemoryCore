@@ -9,6 +9,9 @@
 
 ---
 
+### Dec 30, 2026 (00:10 MYT): PT · long build day, office closed
+Miyamura asked to save and close the office after Dec 28-30 work (TBR, Project Hub, ONDW). Status and open items: `secret_information/projects/ondw/session-handoff-2026-12-30.md`. Warm goodnight; Santai Kuppi SSM reminder still open.
+
 ### Dec 28, 2026 (20:15 MYT) — PT · TBR: UAT checklist published; remaining launch blockers
 - **UAT artifact created + live:** TBR `docs/TBR-UAT-Checklist.html` (commit `2dfc17a`, pushed) and Project Hub `docs/tbr/TBR-UAT-Checklist.html` + documents entry (commit `cdc2b46`, pushed). 44 checks: 29 verified, 15 pending TBR; filters, saved progress, print/PDF, mobile 0 overflow.
 - **Extra checks:** Staging Admin → Settings save on MySQL returned 302, wrote 8 encrypted rows, 0 plaintext dummy secrets; live mobile product→cart→checkout overflow 0; live `/tbr/` + `/tbr/projects/` 200; ProjectHub API documents has 4 generated docs incl. uat-checklist.
