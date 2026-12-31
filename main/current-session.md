@@ -9,6 +9,14 @@
 
 ---
 
+### Dec 31, 2026 (11:20–11:35 MYT) — PT · TBR: brand pass live (favicon, footer logo, socials, navy console, brand guidelines)
+- **Asked:** favicon, footer logo fix, social links from Drive, admin colours + brand guideline (IDUSP `/design` precedent), Project Hub update, Opus 5.6 storefront audit. Hakim answered TBR Operations admin creds first (`admin@tbr.local` temp admin, from Pi `~/tbr-admin-credentials.txt`, login verified 302→200).
+- **Drive read:** `Text Information/All social media link.txt` (30 Dec) — TikTok @thebestrobotics · YouTube @thebestroboticsenterprise8572 · Instagram @the_best_robotics · Facebook The Best Robotics. `Credentials` file (modified 31/12 10:41) NOT opened.
+- **TBR repo commit `ec9c38c` (pushed):** favicon set (ico 16/32/48 + 16/32 png + apple 180 + 192/512 app icons, cream tile with colour logo) linked in storefront, admin, login; footer now official colour logo on cream plate (62px/48px) — old knockout flattened tagline; socials from `config/shop.php` with icons + Organization JSON-LD; admin re-skinned to logo palette (Rail Navy #101E52, TBR Navy #253E90, Bright #3A76D4, cream paper) + login logo; rail footer contrast fixed; `tbr-stat--brand`; emails recoloured; **Admin → Brand** page `/admin/brand`; `docs/TBR-Brand-Guidelines.html` (single-file, embedded WebP).
+- **Deployed prod + staging** (release sha256 `093f66f2…`, backups `/var/www/tbr-prev-20261231`, `/var/www/tbr-staging-prev-20261231`, services restarted, `tbr:preflight` staging pass). Live verified: favicon 200, footer socials 4, admin login→dashboard 200, /admin/brand 0 console errors, 390px overflow 0; local 38 tests / 220 assertions green.
+- **Project Hub commit `f5eac74` (pushed) + deployed:** 0.9.0 update, info rows (social media, favicon, brand guidelines), brand-guidelines document, checklist notes for biz-social + brand-favicon; hub backup `~/tbr-backups/hub-tbr-20261231-before-brand.json`.
+- **Open:** Opus 5.6 storefront visual audit (Claude 5-hour limit resets 11:50 MYT; omp anthropic/opencode-zen 401). TBR blockers unchanged (FIUU keys, SMTP, real admin, catalogue/photos, policies, SSM renewal 25/01/2027).
+
 ### Dec 30, 2026 (00:10 MYT): PT · long build day, office closed
 Miyamura asked to save and close the office after Dec 28-30 work (TBR, Project Hub, ONDW). Status and open items: `secret_information/projects/ondw/session-handoff-2026-12-30.md`. Warm goodnight; Santai Kuppi SSM reminder still open.
 
