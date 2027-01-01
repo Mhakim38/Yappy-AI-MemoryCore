@@ -9,6 +9,9 @@
 
 ---
 
+### Jan 1, 2027 (19:50 MYT): PT · Job Desk + ONDW, office closed
+Miyamura asked to save. Project content is in secret_information: start at `projects/job-desk/session-handoff-2027-01-01.md` (open items waiting on him, one urgent ONDW item first). Wished him Happy New Year.
+
 ### Dec 31, 2026 (11:20–11:35 MYT) — PT · TBR: brand pass live (favicon, footer logo, socials, navy console, brand guidelines)
 - **Asked:** favicon, footer logo fix, social links from Drive, admin colours + brand guideline (IDUSP `/design` precedent), Project Hub update, Opus 5.6 storefront audit. Hakim answered TBR Operations admin creds first (`admin@tbr.local` temp admin, from Pi `~/tbr-admin-credentials.txt`, login verified 302→200).
 - **Drive read:** `Text Information/All social media link.txt` (30 Dec) — TikTok @thebestrobotics · YouTube @thebestroboticsenterprise8572 · Instagram @the_best_robotics · Facebook The Best Robotics. `Credentials` file (modified 31/12 10:41) NOT opened.
